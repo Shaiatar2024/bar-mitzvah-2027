@@ -22,10 +22,68 @@ const REGIONS = { DK: 'דנמרק', DE: 'גרמניה', 'DE→DK': 'גרמניה
 const ORDER = ['todo', 'partial', 'reserved', 'paid', 'onsite'];
 const OK_STATES = ['paid', 'partial', 'reserved'];
 const HE_MONTHS = ['', 'ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
-// Map positions of the sleeping places, in viewBox 342x250 units (spec 5.1).
-const MAP_XY = [[200, 196], [196, 108], [150, 100], [188, 64], [92, 110], [96, 176], [232, 216], [262, 206]];
-const ROUTE_PATH = 'M200 196L196 108L150 100L188 64L92 110L96 176L232 216L262 206';
-const LAND_PATH = 'M132 8L196 4L204 40L236 52L262 96L240 118L252 150L300 168L342 160V250H0V150L40 146L70 150L96 128L88 90L100 60L122 40Z';
+// Route map, from design-reference/Main.dc.html: real coastline, stops placed by their real coordinates
+// (taken from each day's sleep_g link), road waypoints illustrative. viewBox 342x610.
+const MAP_W = 342, MAP_H = 610;
+const MAP_STATIC = `<defs><pattern id="studs" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="3.2" style="fill:rgba(255,255,255,.32)"/></pattern></defs>
+<path d="M45.5 0.0L342.0 0.0L342.0 19.3L323.5 27.8L306.3 40.7L301.4 59.9L289.1 79.2L270.6 83.5L276.8 100.6L279.3 113.4L257.1 117.7L239.9 126.3L247.3 134.8L248.5 145.5L242.4 156.2L230.1 160.5L215.3 156.2L209.1 154.1L217.7 164.8L235.0 171.2L239.9 186.2L242.4 203.3L249.7 216.2L239.9 235.4L247.3 254.7L249.7 271.8L252.2 288.9L221.4 301.8L206.7 312.5L230.1 310.4L262.0 303.9L276.8 323.2L282.9 338.2L274.3 353.2L270.6 370.3L262.0 381.0L279.3 385.3L294.0 400.2L311.2 408.8L332.2 396.0L342.0 400.2L342.0 610.0L0.0 610.0L0.0 541.5L43.1 545.8L57.8 577.9L80.0 584.3L92.3 562.9L98.4 528.7L116.9 509.4L126.7 492.3L139.0 481.6L135.3 455.9L135.3 423.8L107.0 417.4L104.6 406.7L135.3 391.7L151.3 378.8L135.3 353.2L123.0 331.8L114.4 293.2L111.9 256.8L107.0 224.7L104.6 199.1L102.1 181.9L86.1 164.8L65.2 156.2L48.0 143.4L40.6 147.7L45.5 126.3L50.4 104.9L45.5 64.2L43.1 32.1Z" style="fill:var(--map-land);stroke:var(--coast);stroke-width:1.8;stroke-linejoin:round"/>
+<path d="M254.7 160.5L267.0 152.0L286.6 147.7L313.7 134.8L342.0 134.8L342.0 241.9L313.7 246.1L289.1 252.6L267.0 241.9L259.6 220.5L259.6 194.8L254.7 173.4Z" style="fill:var(--map-land);stroke:var(--coast);stroke-width:1.8;stroke-linejoin:round"/>
+<path d="M80.0 169.1L83.7 173.4L83.7 186.2L81.2 196.9L76.3 190.5L76.3 177.6Z M91.0 220.5L100.9 224.7L102.1 246.1L94.7 252.6L84.9 241.9L84.9 231.2Z M67.7 256.8L77.5 271.8L80.0 297.5L70.1 310.4L65.2 288.9L65.2 267.5Z M98.4 325.3L102.1 329.6L94.7 336.0L87.3 331.8Z" style="fill:var(--map-land);stroke:var(--coast);stroke-width:1.5;stroke-linejoin:round"/>
+<path d="M45.5 0.0L342.0 0.0L342.0 19.3L323.5 27.8L306.3 40.7L301.4 59.9L289.1 79.2L270.6 83.5L276.8 100.6L279.3 113.4L257.1 117.7L239.9 126.3L247.3 134.8L248.5 145.5L242.4 156.2L230.1 160.5L215.3 156.2L209.1 154.1L217.7 164.8L235.0 171.2L239.9 186.2L242.4 203.3L249.7 216.2L239.9 235.4L247.3 254.7L249.7 271.8L252.2 288.9L221.4 301.8L206.7 312.5L230.1 310.4L262.0 303.9L276.8 323.2L282.9 338.2L274.3 353.2L270.6 370.3L262.0 381.0L279.3 385.3L294.0 400.2L311.2 408.8L332.2 396.0L342.0 400.2L342.0 610.0L0.0 610.0L0.0 541.5L43.1 545.8L57.8 577.9L80.0 584.3L92.3 562.9L98.4 528.7L116.9 509.4L126.7 492.3L139.0 481.6L135.3 455.9L135.3 423.8L107.0 417.4L104.6 406.7L135.3 391.7L151.3 378.8L135.3 353.2L123.0 331.8L114.4 293.2L111.9 256.8L107.0 224.7L104.6 199.1L102.1 181.9L86.1 164.8L65.2 156.2L48.0 143.4L40.6 147.7L45.5 126.3L50.4 104.9L45.5 64.2L43.1 32.1Z" style="fill:url(#studs)"/>
+<path d="M254.7 160.5L267.0 152.0L286.6 147.7L313.7 134.8L342.0 134.8L342.0 241.9L313.7 246.1L289.1 252.6L267.0 241.9L259.6 220.5L259.6 194.8L254.7 173.4Z" style="fill:url(#studs)"/>
+<path d="M98.4 481.6L123.0 496.6L153.8 503.0L173.5 505.1L200.5 520.1L221.4 545.8L242.4 567.2L262.0 582.2L279.3 582.2" style="fill:none;stroke:var(--map-sea);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M111.9 286.8L153.8 286.8L196.8 295.4L239.9 306.1" style="fill:none;stroke:var(--coast);stroke-width:1.4;stroke-dasharray:2 3"/>
+<text x="104" y="78" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--map-ink);font-family:'Assistant',sans-serif">דנמרק</text>
+<text x="86" y="580" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--map-ink);font-family:'Assistant',sans-serif">גרמניה</text>
+<text x="8" y="342" font-size="11" text-anchor="start" style="fill:var(--map-ink);font-family:'Assistant',sans-serif;font-style:italic">הים הצפוני</text>
+<text x="312" y="332" font-size="11" text-anchor="middle" style="fill:var(--map-ink);font-family:'Assistant',sans-serif;font-style:italic">הים הבלטי</text>`;
+const MAP_HAMBURG = `<circle cx="276.0" cy="577.7" r="7" style="fill:var(--card);stroke:var(--route);stroke-width:3"/>
+<text x="264.0" y="582.7" font-size="14" font-weight="700" text-anchor="end" style="fill:var(--map-ink);font-family:'Assistant',sans-serif;paint-order:stroke;stroke:var(--map-land);stroke-width:3.5px;stroke-linejoin:round">המבורג</text>`;
+const HAMB = [276.0, 577.7];
+const proj = (lat, lon) => [(lon - 7.75) / 2.78 * MAP_W, (56.25 - lat) / 2.85 * MAP_H];
+const coordOf = (u, key) => { const m = new RegExp(`${key}=([\\d.]+)%2C([\\d.]+)`).exec(u || ''); return m ? [parseFloat(m[1]), parseFloat(m[2])] : null; };
+const VIA = [
+  [[53.60, 9.98], [53.75, 9.92]],
+  [[54.30, 9.72], [54.50, 9.56], [54.78, 9.43], [55.0, 9.38], [55.25, 9.49]],
+  [[55.359, 9.4905], [55.50, 9.35], [55.65, 9.22]],
+  [[55.95, 9.45], [56.05, 9.62]],
+  [[56.0, 9.3], [55.8, 8.85], [55.65, 8.5], [55.58, 8.3]],
+  [[55.47, 8.45], [55.33, 8.76], [54.95, 8.87], [54.75, 8.95], [54.6, 8.98]],
+  [[54.2, 9.1], [53.92, 9.52], [53.75, 9.7]],
+];
+const fx = (p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
+
+// true positions, dot positions pushed apart so they don't overlap, route path and leader lines
+function mapGeometry(stops) {
+  const tp = stops.map((s) => (s.ll ? proj(s.ll[0], s.ll[1]) : [171, 305]));
+  const pos = tp.map((p) => [p[0], p[1]]);
+  for (let it = 0; it < 80; it++) {
+    for (let i = 0; i < pos.length; i++) {
+      for (let j = i + 1; j < pos.length; j++) {
+        const dx = pos[j][0] - pos[i][0], dy = pos[j][1] - pos[i][1], dd = Math.hypot(dx, dy) || 0.01;
+        if (dd < 44) { const k = (44 - dd) / 2 / dd; pos[i][0] -= dx * k; pos[i][1] -= dy * k; pos[j][0] += dx * k; pos[j][1] += dy * k; }
+      }
+      const ox = pos[i][0] - HAMB[0], oy = pos[i][1] - HAMB[1], od = Math.hypot(ox, oy) || 0.01;
+      if (od < 34) { const k = (34 - od) / od; pos[i][0] += ox * k; pos[i][1] += oy * k; }
+      pos[i][0] = Math.min(Math.max(pos[i][0], 20), MAP_W - 20); pos[i][1] = Math.min(Math.max(pos[i][1], 20), MAP_H - 20);
+    }
+  }
+  const leg0 = DATA.days[0].legs && DATA.days[0].legs[0];
+  const sg = leg0 ? coordOf(leg0.g, 'origin') : null;
+  const startXY = sg ? proj(sg[0], sg[1]) : null;
+  const chain = (startXY ? [startXY] : []).concat(tp).concat(startXY ? [startXY] : []);
+  let routeD = '';
+  chain.forEach((p, i) => {
+    routeD += (i === 0 ? 'M' : 'L') + fx(p);
+    if (i < chain.length - 1 && VIA[i] && (i > 0 || startXY)) VIA[i].forEach((v) => { routeD += `L${fx(proj(v[0], v[1]))}`; });
+  });
+  let leadersD = '';
+  tp.forEach((p, i) => {
+    leadersD += `M${(p[0] - 3).toFixed(1)} ${p[1].toFixed(1)}a3 3 0 1 0 6 0a3 3 0 1 0 -6 0`;
+    if (Math.hypot(pos[i][0] - p[0], pos[i][1] - p[1]) > 6) leadersD += `M${fx(p)}L${fx(pos[i])}`;
+  });
+  return { pos, routeD, leadersD };
+}
 
 const app = document.getElementById('app');
 const view = document.getElementById('view');
@@ -128,12 +186,12 @@ function stopsList() {
   DATA.days.forEach((d) => {
     if (!d.sleep) return;
     const last = stops[stops.length - 1];
-    if (last && last.name === d.sleep) last.dates.push(d.date); else stops.push({ name: d.sleep, dates: [d.date] });
+    if (last && last.name === d.sleep) last.dates.push(d.date); else stops.push({ name: d.sleep, dates: [d.date], ll: coordOf(d.sleep_g, 'destination') });
   });
   return stops.map((s, i) => {
     const a = parts(s.dates[0]), b = parts(s.dates[s.dates.length - 1]);
     const text = s.dates.length > 1 ? `${a.d}–${b.d}/${b.m}` : `${a.d}/${a.m}`;
-    return { ...s, n: i + 1, text, xy: MAP_XY[i] || null };
+    return { ...s, n: i + 1, text };
   });
 }
 
@@ -180,7 +238,8 @@ function renderHome() {
   const nightsText = `${nOk} מתוך ${nights.length} לילות שמורים`;
   const items = allItems();
 
-  const dots = stops.filter((s) => s.xy).map((s) => `<a class="dot" href="${dayHref(s.dates[0])}" style="left:${(s.xy[0] / 342 * 100).toFixed(2)}%;top:${(s.xy[1] / 250 * 100).toFixed(2)}%" aria-label="לילה ${s.n}: ${esc(s.name)}, ${esc(s.text)}">${s.n}</a>`).join('');
+  const geo = mapGeometry(stops);
+  const dots = stops.map((s, i) => `<a class="dot" href="${dayHref(s.dates[0])}" style="left:${(geo.pos[i][0] / MAP_W * 100).toFixed(2)}%;top:${(geo.pos[i][1] / MAP_H * 100).toFixed(2)}%" aria-label="לילה ${s.n}: ${esc(s.name)}, ${esc(s.text)}">${s.n}</a>`).join('');
 
   const counts = ORDER.map((s) => {
     const n = items.filter((x) => x.bk.state === s).length;
@@ -227,22 +286,18 @@ function renderHome() {
 
   <section class="sec" aria-labelledby="h-route">
     <h2 id="h-route">המסלול</h2>
-    <p class="sub">לילה אחרי לילה. המספרים הם נקודות הלינה.</p>
+    <p class="sub">נקודות הלינה לפי המיקום האמיתי שלהן. המספרים הם סדר הלילות.</p>
     <div class="map">
-      <svg viewBox="0 0 342 250" preserveAspectRatio="xMidYMid meet" role="img" aria-label="מפה מסוגננת של המסלול מהמבורג לדנמרק ובחזרה">
-        <defs><pattern id="studs" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="3.2" fill="rgba(255,255,255,.32)"/></pattern></defs>
-        <path d="${LAND_PATH}" style="fill:var(--map-land);stroke:var(--coast);stroke-width:2.5;stroke-linejoin:round"/>
-        <path d="${LAND_PATH}" fill="url(#studs)"/>
-        <path d="M14 40q8-6 16 0t16 0M20 64q8-6 16 0t16 0M8 98q8-6 16 0t16 0M120 150q8-6 16 0t16 0" style="fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;opacity:.75"/>
-        <text x="150" y="28" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--map-ink);font-family:'Assistant',sans-serif">דנמרק</text>
-        <text x="60" y="226" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--map-ink);font-family:'Assistant',sans-serif">גרמניה</text>
-        <text x="40" y="22" font-size="10" text-anchor="middle" style="fill:var(--map-ink);font-family:'Assistant',sans-serif">הים הצפוני</text>
-        <path d="${ROUTE_PATH}" style="fill:none;stroke:var(--route);stroke-width:3;stroke-dasharray:7 6;stroke-linecap:round;stroke-linejoin:round"/>
+      <svg viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="מפה של המסלול: מהמבורג צפונה לדנמרק, מערבה לחוף, וחזרה דרך חוף הים הצפוני להמבורג">
+        ${MAP_STATIC}
+        <path d="${geo.routeD}" style="fill:none;stroke:var(--route);stroke-width:2.6;stroke-dasharray:7 6;stroke-linecap:round;stroke-linejoin:round"/>
+        <path d="${geo.leadersD}" style="fill:var(--route);stroke:var(--route);stroke-width:1.4"/>
+        ${MAP_HAMBURG}
         <g class="camper">
           <rect x="-10" y="-8" width="20" height="12" rx="3" style="fill:#fff;stroke:var(--coast);stroke-width:1.6"/>
           <rect x="2" y="-5.5" width="5" height="4.5" rx="1" style="fill:var(--coast)"/>
-          <circle cx="-5" cy="5" r="2.4" style="fill:var(--ink)"/>
-          <circle cx="5" cy="5" r="2.4" style="fill:var(--ink)"/>
+          <circle cx="-5" cy="5" r="2.4" style="fill:var(--coast)"/>
+          <circle cx="5" cy="5" r="2.4" style="fill:var(--coast)"/>
         </g>
       </svg>
       ${dots}
@@ -286,10 +341,10 @@ function renderHome() {
   const camper = view.querySelector('.camper');
   if (camper && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const m = document.createElementNS('http://www.w3.org/2000/svg', 'animateMotion');
-    m.setAttribute('dur', '24s'); m.setAttribute('repeatCount', 'indefinite'); m.setAttribute('path', ROUTE_PATH);
+    m.setAttribute('dur', '40s'); m.setAttribute('repeatCount', 'indefinite'); m.setAttribute('path', geo.routeD);
     camper.appendChild(m);
   } else if (camper) {
-    camper.setAttribute('transform', 'translate(200 196)');
+    camper.setAttribute('transform', `translate(${fx(HAMB)})`);
   }
   view.querySelectorAll('[data-theme-set]').forEach((btn) => btn.addEventListener('click', () => {
     applyTheme(btn.dataset.themeSet);

@@ -107,7 +107,7 @@ main:focus{outline:none}
 .box{background:var(--card);border:2px solid var(--outline);border-bottom-width:4px;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
 
 /* map */
-.map{position:relative;width:100%;aspect-ratio:342/250;border-radius:14px;overflow:hidden;background-color:var(--map-sea);background-image:radial-gradient(circle,rgba(255,255,255,.3) 0 3px,transparent 3.6px);background-size:22px 22px;border:3px solid var(--outline);border-bottom-width:6px;direction:ltr}
+.map{position:relative;width:100%;aspect-ratio:342/610;border-radius:14px;overflow:hidden;background-color:var(--map-sea);background-image:radial-gradient(circle,rgba(255,255,255,.3) 0 3px,transparent 3.6px);background-size:22px 22px;border:3px solid var(--outline);border-bottom-width:6px;direction:ltr}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
 .dot{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--pin-bg);color:var(--pin-fg)!important;border:3px solid var(--outline);display:flex;align-items:center;justify-content:center;font-family:'Secular One',sans-serif;font-size:15px;text-decoration:none}
 .dot::after{content:"";position:absolute;inset:-7px}
