@@ -1,0 +1,1067 @@
+{
+ "trip": {
+  "title": "המבורג ← בילונד ← המבורג",
+  "dates": "2027-07-13..2027-07-24",
+  "family": "2 מבוגרים, ילדים בני 13, 9, 5",
+  "camper": "Indie Campers Family Plus Select, 7.45 מ' אורך, 3.20 מ' גובה",
+  "total_km": 958,
+  "total_drive_min": 954,
+  "status_labels": {
+   "paid": "שולם",
+   "partial": "שולם חלקית",
+   "reserved": "שמור",
+   "todo": "להזמין",
+   "onsite": "קונים במקום"
+  }
+ },
+ "days": [
+  {
+   "date": "2027-07-13",
+   "dow": "ג׳",
+   "title": "נוחתים, אוספים את הקרוואן, נוסעים צפונה",
+   "region": "DE",
+   "sleep": "Familien-Camping Padenstedt",
+   "sleep_link": "https://www.familien-campingplatz.de/",
+   "notes": [
+    "15:45 נחיתה. מונית מהתחנה מול הטרמינל (או Hansa-Taxi 211211, ואן לחמישה), ~30 דק'.",
+    "עד 18:00 בתחנה (גרייבר: זה מספיק). מסירה והתארגנות עד שעה וחצי. יציאה ~19:30.",
+    "ארוחת ערב: McDonald's בנוימינסטר (Altonaer Straße), 71 דק' מהתחנה, פתוח עד 01:00. 11 דק' משם לקמפינג. לא להיכנס עם הקרוואן לדרייב-אין (גובה 3.20 מ'): לחנות ולהיכנס.",
+    "הקמפינג כתב: מגיעים עד 21:00, לא יותר מאוחר. אם מתעכבים: לוותר על העצירה לאוכל או להתקשר 04321/82697."
+   ],
+   "acts": [
+    "pad"
+   ],
+   "legs": [
+    {
+     "frm": "תחנת Indie Campers, המבורג",
+     "to": "קמפינג פאדנשטדט",
+     "km": 72,
+     "mins": 77,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=54.0469%2C9.9252&travelmode=driving&origin=53.53%2C10.07",
+     "w": "https://waze.com/ul?ll=54.0469%2C9.9252&navigate=yes"
+    }
+   ],
+   "km": 72,
+   "drive": 77,
+   "longest": 77,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=54.0469%2C9.9252&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=54.0469%2C9.9252&navigate=yes",
+   "extra": [
+    {
+     "name": "McDonald's נוימינסטר, Altonaer Straße (ארוחת ערב)",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=54.0593%2C9.9822&travelmode=driving",
+     "w": "https://waze.com/ul?ll=54.0593%2C9.9822&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "הקרוואן (Indie Campers דרך גרייבר)",
+     "state": "partial",
+     "detail": "סה״כ 2,905 €. שולמה מקדמה 1,452 € (6 תשלומים של 888.14 ₪). יתרה כ-1,453 €.",
+     "due": "2027-05-29",
+     "when": "עד כ-29/5/2027 (45 יום לפני האיסוף). גרייבר שולחים תזכורת.",
+     "link": "https://www.graiver.co.il/"
+    },
+    {
+     "what": "מונית ואן מהשדה לתחנת Indie",
+     "state": "todo",
+     "detail": "Hansa-Taxi, ואן לחמישה עם מושבי בטיחות. 45-55 € (הערכה).",
+     "due": "2027-07-01",
+     "when": "שבוע-שבועיים לפני הטיסה",
+     "link": "https://www.hansataxi.de/"
+    },
+    {
+     "what": "Familien-Camping Padenstedt",
+     "state": "reserved",
+     "detail": "52.50 €, משלמים במקום. מגיעים עד 21:00. ביטול חינם עד 14 יום לפני.",
+     "link": "https://www.familien-campingplatz.de/"
+    }
+   ],
+   "dests": [
+    {
+     "id": "pad",
+     "name_he": "הקמפינג בפאדנשטדט",
+     "day": "13-14/7",
+     "intro_he": "הלילה הראשון. בקמפינג יש אגם דגים קטן (Forellensee) לשחייה. מגיעים בערב, אז האגם הוא בעיקר לבוקר שלמחרת, אם יש זמן לפני הקניות.",
+     "activities": [
+      {
+       "name_he": "האגם של הקמפינג (Forellensee)",
+       "name_local": "Forellensee, Familien-Camping Padenstedt",
+       "type": "nature",
+       "why_kids_he": "שחייה או שכשוך, דיג-מבט בדגים ומגרש משחקים: פורקים אנרגיה אחרי הטיסה, והקטן ישן טוב אחר כך.",
+       "duration": "1-2 שעות בערב או בבוקר",
+       "price": "כלול במחיר הלילה בקמפינג (~38€ ללילה לפי promobil, שנה לא ברורה)",
+       "price_status": "estimate",
+       "price_link": "https://www.camping.info/en/campsite/familien-camping-forellensee",
+       "season_hours": "הקמפינג פתוח כל השנה; שחייה באגם לפי מזג אוויר (לא אומת אם יש מציל)",
+       "link": "https://www.camping.info/en/campsite/familien-camping-forellensee",
+       "lat": 54.04693,
+       "lon": 9.92519,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Padenstedt_01.jpg/960px-Padenstedt_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Christian Alexander Tietgen / CC BY 4.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Padenstedt_01.jpg"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Padenstedt_12.jpg/960px-Padenstedt_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Christian Alexander Tietgen / CC BY 4.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Padenstedt_12.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=54.04693%2C9.92519&travelmode=driving",
+       "w": "https://waze.com/ul?ll=54.04693%2C9.92519&navigate=yes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-07-14",
+   "dow": "ד׳",
+   "title": "בוקר רגוע, קנייה גדולה, חוצים לדנמרק",
+   "region": "DE→DK",
+   "sleep": "Dancamps Kolding",
+   "sleep_link": "https://www.dancamps.dk/en/kolding/",
+   "notes": [
+    "יום אחרי הנחיתה, אז בלי לחץ: קמים לאט, ואם בא, טבילה באגם של הקמפינג. יוצאים ~09:30.",
+    "קנייה גדולה ל-3 ימים ב-famila נוימינסטר, 16 דק' מהקמפינג. אפשר לקחת את הזמן.",
+    "Scandinavian Park, ממש לפני הגבול (1:16 ש׳): סולר, שתייה זולה, וצהריים ב-Burger King.",
+    "משם 71 דק' לקולדינג, מגיעים ~15:00. בוחרים מגרש בין הסימונים הלבנים. Dons Landevej 101, טל' 7552 1388. בלי חוף ובריכה.",
+    "ויתרנו על חיתאבו (9/12): הוויקינגים בריבה ב-21/7 מתאימים יותר לילדים."
+   ],
+   "acts": [],
+   "legs": [
+    {
+     "frm": "קמפינג פאדנשטדט",
+     "to": "famila נוימינסטר (קנייה גדולה)",
+     "km": 8,
+     "mins": 16,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=54.0594%2C10.0109&travelmode=driving&origin=54.0469%2C9.9252",
+     "w": "https://waze.com/ul?ll=54.0594%2C10.0109&navigate=yes"
+    },
+    {
+     "frm": "famila נוימינסטר (קנייה גדולה)",
+     "to": "Scandinavian Park (דלק וקניות)",
+     "km": 98,
+     "mins": 76,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=54.7782%2C9.3369&travelmode=driving&origin=54.0594%2C10.0109",
+     "w": "https://waze.com/ul?ll=54.7782%2C9.3369&navigate=yes"
+    },
+    {
+     "frm": "Scandinavian Park (דלק וקניות)",
+     "to": "Dancamps Kolding",
+     "km": 93,
+     "mins": 71,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.536827%2C9.449558&travelmode=driving&origin=54.7782%2C9.3369",
+     "w": "https://waze.com/ul?ll=55.536827%2C9.449558&navigate=yes"
+    }
+   ],
+   "km": 199,
+   "drive": 163,
+   "longest": 76,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=55.536827%2C9.449558&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=55.536827%2C9.449558&navigate=yes",
+   "extra": [],
+   "book": [
+    {
+     "what": "Dancamps Kolding",
+     "state": "paid",
+     "detail": "שולם 241.11 קרונות (כולל Super Flex). קוד השער במייל האישור.",
+     "link": "https://www.dancamps.dk/en/kolding/"
+    }
+   ],
+   "dests": []
+  },
+  {
+   "date": "2027-07-15",
+   "dow": "ה׳",
+   "title": "בוקר רגוע, ומשם ישר ל-LEGO House",
+   "region": "DK",
+   "sleep": "LEGOLAND Holiday Village",
+   "sleep_link": "https://www.legoland.dk/en/short-break/you-can-stay-here/legoland-holiday-village/camping/",
+   "notes": [
+    "בוקר בלי לחץ בקולדינג. יוצאים ~12:15, 42 דק' לבילונד.",
+    "חונים בחניון Granvej 9: מתאים לרכבים גדולים, 15 קרונות לשעה, ~15 דק' הליכה. לא להיכנס לחניון הקומות.",
+    "13:30 LEGO House בשעת כניסה מוזמנת (ההזמנות ל-2027 נפתחות ב-1/1/2027). 3-4 שעות.",
+    "~16:30 ארוחה ב-MINI CHEF (להזמין שולחן). שעות יולי 2027 עוד לא פורסמו: אם נסגר ב-16:00, הלו״ז הזה לא עובד.",
+    "משם 6 דק' לקמפינג. צ'ק-אין מ-15:00. מגרש רגיל מתאים עד 8 מ'."
+   ],
+   "acts": [],
+   "legs": [
+    {
+     "frm": "Dancamps Kolding",
+     "to": "חניון Granvej 9 (ליד LEGO House)",
+     "km": 40,
+     "mins": 42,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.73792%2C9.11158&travelmode=driving&origin=55.536827%2C9.449558",
+     "w": "https://waze.com/ul?ll=55.73792%2C9.11158&navigate=yes"
+    },
+    {
+     "frm": "חניון Granvej 9 (ליד LEGO House)",
+     "to": "LEGOLAND Holiday Village",
+     "km": 2,
+     "mins": 6,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.7297%2C9.1357&travelmode=driving&origin=55.73792%2C9.11158",
+     "w": "https://waze.com/ul?ll=55.7297%2C9.1357&navigate=yes"
+    }
+   ],
+   "km": 42,
+   "drive": 48,
+   "longest": 42,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=55.7297%2C9.1357&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=55.7297%2C9.1357&navigate=yes",
+   "extra": [
+    {
+     "name": "LEGO House (כניסה)",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.7311%2C9.1149&travelmode=driving",
+     "w": "https://waze.com/ul?ll=55.7311%2C9.1149&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "כרטיס קומבי: LEGO House בשעה 13:30 + לגולנד",
+     "state": "todo",
+     "detail": "בוחרים שעה ל-LEGO House, והכניסה ללגולנד תקפה עד 6 ימים לפני או אחרי. כ-449 קרונות לאדם (מחיר 2026, הערכה).",
+     "due": "2027-01-01",
+     "when": "ב-1/1/2027, כשנפתחות ההזמנות",
+     "link": "https://www.legohouse.com/en-gb/tickets"
+    },
+    {
+     "what": "שולחן ב-MINI CHEF בסביבות 16:30",
+     "state": "todo",
+     "detail": "שעות יולי 2027 עוד לא פורסמו. אם נסגר ב-16:00, להקדים.",
+     "due": "2027-01-01",
+     "when": "ב-1/1/2027, יחד עם הכרטיסים",
+     "link": "https://www.legohouse.com/en-gb/explore/eateries"
+    },
+    {
+     "what": "LEGOLAND Holiday Village, קמפינג",
+     "state": "reserved",
+     "detail": "שני לילות. 1,476.06 קרונות כולל כיסוי ביטול. ביטול עד 1/7/2027. (לא אימתתי אם התשלום כבר ירד.)",
+     "link": "https://www.legoland.dk/en/short-break/you-can-stay-here/legoland-holiday-village/camping/"
+    }
+   ],
+   "dests": []
+  },
+  {
+   "date": "2027-07-16",
+   "dow": "ו׳",
+   "title": "לגולנד, יום מלא",
+   "region": "DK",
+   "sleep": "LEGOLAND Holiday Village",
+   "notes": [
+    "הולכים ברגל לפארק. הקרוואן לא זז.",
+    "הפארק ביולי 10:00-20:00 (לפי 2026); מתקנים נסגרים שעה לפני."
+   ],
+   "acts": [],
+   "legs": [],
+   "km": 0,
+   "drive": 0,
+   "longest": 0,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=55.7297%2C9.1357&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=55.7297%2C9.1357&navigate=yes",
+   "extra": [
+    {
+     "name": "LEGOLAND Billund",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.735%2C9.1265&travelmode=driving",
+     "w": "https://waze.com/ul?ll=55.735%2C9.1265&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "לגולנד, יום מלא",
+     "state": "todo",
+     "detail": "כלול בכרטיס הקומבי של 15/7.",
+     "due": "2027-01-01",
+     "when": "ב-1/1/2027, עם הכרטיס הקומבי",
+     "link": "https://www.legoland.dk/en/tickets-passes/"
+    }
+   ],
+   "dests": []
+  },
+  {
+   "date": "2027-07-17",
+   "dow": "ש׳",
+   "title": "בוקר בלגולנד (לא חובה), ואז לאגמים",
+   "region": "DK",
+   "sleep": "Terrassen Camping, Laven",
+   "sleep_link": "https://www.terrassen.dk/en/",
+   "notes": [
+    "צ'ק-אאוט מהקמפינג עד 11:00. אם נשארים לבוקר בפארק: יוצאים מהמגרש לפני 11:00 וחונים בחניון של הפארק (לבדוק חניה לקרוואן).",
+    "כרטיס יומיים: היום השני עד 6 ימים אחרי הראשון. שבת כנראה היום העמוס ביותר.",
+    "86 דק' ישר לאגמים. ילינג רק אם מוותרים על הבוקר בפארק.",
+    "בקמפינג: בריכה מחוממת עם נוף לאגם, טרמפולינות, השכרת קאנו."
+   ],
+   "acts": [
+    "jelling"
+   ],
+   "legs": [
+    {
+     "frm": "LEGOLAND Holiday Village",
+     "to": "Terrassen Camping, אגם יולסו",
+     "km": 83,
+     "mins": 86,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=56.1254%2C9.711&travelmode=driving&origin=55.7297%2C9.1357",
+     "w": "https://waze.com/ul?ll=56.1254%2C9.711&navigate=yes"
+    }
+   ],
+   "km": 83,
+   "drive": 86,
+   "longest": 86,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=56.1254%2C9.711&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=56.1254%2C9.711&navigate=yes",
+   "extra": [],
+   "book": [
+    {
+     "what": "Terrassen Camping, Laven",
+     "state": "partial",
+     "detail": "שני לילות. סה״כ 1,649.70 קרונות, שולמו 412.43. יתרה 1,237.27 קרונות. לא משלמים במקום.",
+     "due": "2027-06-17",
+     "when": "עד 17/6/2027",
+     "link": "https://www.terrassen.dk/en/"
+    }
+   ],
+   "dests": [
+    {
+     "id": "jelling",
+     "name_he": "ילינג (Jelling)",
+     "day": "17/7",
+     "intro_he": "אבני הרונות של הרלד בלוטוט ותלי הקבורה המלכותיים הם האזור החיצוני שאפשר לעשות כמעט חינם, ומרכז המבקרים הוא מוזיאון אינטראקטיבי (פחות מומלץ להורים). קצר: שעה.",
+     "activities": [
+      {
+       "name_he": "אבני הרונות ותלי המלכים (Jelling)",
+       "name_local": "Jelling Stones and royal mounds, Kongernes Jelling",
+       "type": "viking",
+       "why_kids_he": "מטפסים על התלים הענקיים ורואים את 'תעודת הלידה של דנמרק', והילדים עד 18 נכנסים חינם למרכז. מוסיפה חיבור לוויקינגים.",
+       "duration": "1-1.5 שעות",
+       "price": "מבוגר 60 DKK, ילדים חינם (דף רשמי, שנה לא צוינה) = 120 DKK למשפחה; השטח החיצוני והאבנים: לבדוק אם חינם",
+       "price_status": "verified",
+       "price_link": "https://kongernesjelling.dk/en",
+       "season_hours": "שלישי-ראשון 10-16, סגור ב-ב' לפי הדף (מסמך המסלול ציין 10-17: לוודא ל-17/7, שבת)",
+       "link": "https://kongernesjelling.dk/en",
+       "lat": 55.7567,
+       "lon": 9.4182,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jelling%2C_view_from_the_northern_mound-2%2C_July_2015.jpg/960px-Jelling%2C_view_from_the_northern_mound-2%2C_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Jelling, view from the northern mound-2, July 2015.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Jelling,_view_from_the_northern_mound-2,_July_2015.jpg"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Runesten_i_Jelling.jpg/960px-Runesten_i_Jelling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Runesten i Jelling.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Runesten_i_Jelling.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=55.7567%2C9.4182&travelmode=driving",
+       "w": "https://waze.com/ul?ll=55.7567%2C9.4182&navigate=yes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-07-18",
+   "dow": "א׳",
+   "title": "יום אגם: ספינה, קאנו, בריכה",
+   "region": "DK",
+   "sleep": "Terrassen Camping, Laven",
+   "notes": [
+    "יום בלי נהיגה."
+   ],
+   "acts": [
+    "silkeborg"
+   ],
+   "legs": [
+    {
+     "frm": "Terrassen Camping, אגם יולסו",
+     "to": "AQUA סילקבורג",
+     "km": 15,
+     "mins": 21,
+     "over": false,
+     "optional": true,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=56.153%2C9.5594&travelmode=driving&origin=56.1254%2C9.711",
+     "w": "https://waze.com/ul?ll=56.153%2C9.5594&navigate=yes"
+    }
+   ],
+   "km": 0,
+   "drive": 0,
+   "longest": 0,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=56.1254%2C9.711&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=56.1254%2C9.711&navigate=yes",
+   "extra": [],
+   "book": [
+    {
+     "what": "ספינת הקיטור Hjejlen",
+     "state": "todo",
+     "detail": "אפשר גם בקופה, אבל ביולי עמוס.",
+     "due": "2027-07-11",
+     "when": "כשבוע לפני (הערכה)",
+     "link": "https://hjejleselskabet.dk/cruises/?lang=en"
+    },
+    {
+     "what": "קאנו",
+     "state": "onsite",
+     "detail": "משכירים בקמפינג."
+    }
+   ],
+   "dests": [
+    {
+     "id": "silkeborg",
+     "name_he": "אגמי סילקבורג (Silkeborg)",
+     "day": "17-18/7",
+     "intro_he": "יום האגם: ספינה, קאנו ובריכה, בלי נהיגה. הספינה Hjejlen היא ההיכרות הטובה ביותר עם האגמים, והקאנו הופך את היום לפעיל.",
+     "activities": [
+      {
+       "name_he": "ספינת הקיטור Hjejlen להימלביירגט",
+       "name_local": "Hjejlen paddle steamer, Silkeborg - Himmelbjerget",
+       "type": "boat",
+       "why_kids_he": "ספינת קיטור היסטורית מ-1861 על האגמים, עם נוף ויציאה לטיפוס. הילדים יאהבו להסתכל על המנוע ולשחק על הסיפון.",
+       "duration": "~75 ד' לכל כיוון מסילקבורג; ~5-6 שעות כולל הליכה",
+       "price": "משפחה (3 מבוגרים/12+ ו-2 ילדים 4-11) הלוך-חזור מסילקבורג: 3x260 + 2x130 = 1,040 DKK. מ-Ry: 3x190+2x95 = 760 DKK (מחירון רשמי, שנה לא צוינה, כנראה 2026)",
+       "price_status": "verified",
+       "price_link": "https://hjejleselskabet.dk/prices-and-opening-hours/?lang=en",
+       "season_hours": "עונת 2026 2/5-27/9. לוח 2027 לא פורסם, לבדוק באביב. מזח בסילקבורג (Sejsvej 2); הספינה עוצרת גם בלאבן",
+       "link": "https://hjejleselskabet.dk/cruises/?lang=en",
+       "lat": 56.1698,
+       "lon": 9.5559,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hjejlen_i_Silkeborg_Havn.jpg/960px-Hjejlen_i_Silkeborg_Havn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Hjejlen i Silkeborg Havn.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Hjejlen_i_Silkeborg_Havn.jpg"
+        },
+        {
+         "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SS_HJEJLEN_1865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+         "credit": "Wikimedia Commons: File:SS HJEJLEN 1865.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:SS_HJEJLEN_1865.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=56.1698%2C9.5559&travelmode=driving",
+       "w": "https://waze.com/ul?ll=56.1698%2C9.5559&navigate=yes"
+      },
+      {
+       "name_he": "טיפוס בהימלביירגט והמגדל",
+       "name_local": "Himmelbjerget hike and tower",
+       "type": "nature",
+       "why_kids_he": "הגבעה הנודעת של דנמרק (147 מ') עם מגדל תצפית, והילדים יתחרו מי מגיע ראשון. פיקניק על הדשא.",
+       "duration": "1-1.5 שעות",
+       "price": "חינם (המגדל: לבדוק)",
+       "price_status": "estimate",
+       "price_link": "",
+       "season_hours": "פתוח כל השנה; מגיעים בספינה, ברגל או ברכב",
+       "link": "https://hjejleselskabet.dk/cruises/?lang=en",
+       "lat": 56.1052,
+       "lon": 9.6851,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_tower_at_Himmelbjerget.jpg/960px-The_tower_at_Himmelbjerget.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:The tower at Himmelbjerget.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:The_tower_at_Himmelbjerget.jpg"
+        },
+        {
+         "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Himmelbjerget_taarnet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+         "credit": "Wikimedia Commons: File:Himmelbjerget taarnet.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Himmelbjerget_taarnet.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=56.1052%2C9.6851&travelmode=driving",
+       "w": "https://waze.com/ul?ll=56.1052%2C9.6851&navigate=yes"
+      },
+      {
+       "name_he": "השכרת קאנו וקיאק באגם",
+       "name_local": "Canoe and kayak rental, Julsø / Silkeborg Lakes",
+       "type": "boat",
+       "why_kids_he": "חותרים בעצמם, ואפשר להשתכשך ולשחות. בן 13 יכול לשבת בקדמת הקאנו, ובן 5 עם חגורה.",
+       "duration": "1-3 שעות",
+       "price": "~150-250 DKK לשעה לקאנו [הערכה]. מחיר לא פורסם",
+       "price_status": "estimate",
+       "price_link": "",
+       "season_hours": "מאי-ספטמבר. Terrassen Camping משכיר קאנו (מסמך המסלול); Silkeborg Kanocenter, Østergade 36, פתוח 1/4-30/9",
+       "link": "https://www.silkeborgkanocenter.dk/en/",
+       "lat": 56.1702,
+       "lon": 9.5545,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kanus_in_Silkeborg_%282015%29.jpg/960px-Kanus_in_Silkeborg_%282015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Kanus in Silkeborg (2015).jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Kanus_in_Silkeborg_(2015).jpg"
+        },
+        {
+         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Canoe_at_sejs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+         "credit": "Wikimedia Commons: File:Canoe at sejs.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Canoe_at_sejs.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=56.1702%2C9.5545&travelmode=driving",
+       "w": "https://waze.com/ul?ll=56.1702%2C9.5545&navigate=yes"
+      },
+      {
+       "name_he": "AQUA - אקווריום ופארק חיות (יום גשם)",
+       "name_local": "AQUA Akvarium & Dyrepark",
+       "type": "animals",
+       "why_kids_he": "אקווריום המים המתוקים הגדול בצפון אירופה, לוטרות ובונים. מצוין ליום גשם.",
+       "duration": "2-3 שעות",
+       "price": "3 מבוגרים/12+ x 200 + 2 ילדים 3-11 x 130 = 860 DKK (visitaarhus, שנה לא צוינה)",
+       "price_status": "verified",
+       "price_link": "https://www.visitaarhus.com/ln-int/aqua-gdk604571",
+       "season_hours": "פתוח כל השנה; שעות קיץ לא אומתו",
+       "link": "https://www.visitaarhus.com/ln-int/aqua-gdk604571",
+       "lat": 56.153,
+       "lon": 9.5594,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Aqua_Silkeborg.jpg/960px-Aqua_Silkeborg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Aqua Silkeborg.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Aqua_Silkeborg.jpg"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Vejls%C3%B8vej%2C_Silkeborg_2014.jpg/960px-Vejls%C3%B8vej%2C_Silkeborg_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Vejlsøvej, Silkeborg 2014.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Vejls%C3%B8vej,_Silkeborg_2014.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=56.153%2C9.5594&travelmode=driving",
+       "w": "https://waze.com/ul?ll=56.153%2C9.5594&navigate=yes"
+      },
+      {
+       "name_he": "שחייה באגם ובריכת הקמפינג; Ry",
+       "name_local": "Swimming Julsø; Ry harbour",
+       "type": "beach",
+       "why_kids_he": "שחייה באגם או בבריכה המחוממת של Terrassen (מסמך המסלול). Silkeborg Bad הוא מרכז אמנות ולא בריכה (הוסר). מקום מדויק לשחייה באגם יש לוודא בקמפינג; Ry היא עיירת הנמל של Hjejlen.",
+       "duration": "1-2 שעות",
+       "price": "בריכה בקמפינג כלולה; אגם חינם [הערכה]",
+       "price_status": "estimate",
+       "price_link": "",
+       "season_hours": "בריכה מחוממת אמצע מאי-ספטמבר (מסמך המסלול)",
+       "link": "https://www.terrassen.dk/en/",
+       "lat": 56.1254,
+       "lon": 9.711,
+       "images": [],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=56.1254%2C9.711&travelmode=driving",
+       "w": "https://waze.com/ul?ll=56.1254%2C9.711&navigate=yes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-07-19",
+   "dow": "ב׳",
+   "title": "מערבה, אל הים ומגדלור בלוואנד",
+   "region": "DK",
+   "sleep": "Hvidbjerg Strand Camping, Blåvand",
+   "sleep_link": "https://www.hvidbjerg.dk/",
+   "notes": [
+    "נסיעה ארוכה, 2:35 שעות: לפצל עם הפסקה באמצע.",
+    "צ'ק-אין מ-14:00. בקמפינג: פארק מים מקורה עם מגלשה, Play City, טרמפולינות.",
+    "בערב: שקיעה ב-Blåvandshuk Fyr, בערך ב-21:57 (חישוב)."
+   ],
+   "acts": [],
+   "legs": [
+    {
+     "frm": "Terrassen Camping, אגם יולסו",
+     "to": "Hvidbjerg Strand, בלוואנד",
+     "km": 186,
+     "mins": 155,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.546134%2C8.135446&travelmode=driving&origin=56.1254%2C9.711",
+     "w": "https://waze.com/ul?ll=55.546134%2C8.135446&navigate=yes"
+    }
+   ],
+   "km": 186,
+   "drive": 155,
+   "longest": 155,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=55.546134%2C8.135446&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=55.546134%2C8.135446&navigate=yes",
+   "extra": [
+    {
+     "name": "Blåvandshuk Fyr (שקיעה)",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.557828%2C8.083255&travelmode=driving",
+     "w": "https://waze.com/ul?ll=55.557828%2C8.083255&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "Hvidbjerg Strand Camping, בלוואנד",
+     "state": "paid",
+     "detail": "שני לילות. שולם 2,409 קרונות, כולל ביטוח ביטול Plus. צ'ק-אין מ-14:00.",
+     "link": "https://www.hvidbjerg.dk/"
+    }
+   ],
+   "dests": []
+  },
+  {
+   "date": "2027-07-20",
+   "dow": "ג׳",
+   "title": "יום בבלוואנד: מגדלור, בונקרים, חוף",
+   "region": "DK",
+   "sleep": "Hvidbjerg Strand Camping, Blåvand",
+   "notes": [
+    "יום בלי נהיגה עם הקרוואן.",
+    "לטפס על המגדלור, בונקרים בחוף, מוזיאון Tirpitz, בריכה בקמפינג."
+   ],
+   "acts": [],
+   "legs": [],
+   "km": 0,
+   "drive": 0,
+   "longest": 0,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=55.546134%2C8.135446&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=55.546134%2C8.135446&navigate=yes",
+   "extra": [
+    {
+     "name": "Blåvandshuk Fyr",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.557828%2C8.083255&travelmode=driving",
+     "w": "https://waze.com/ul?ll=55.557828%2C8.083255&navigate=yes"
+    },
+    {
+     "name": "Tirpitz, Blåvand",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.55031%2C8.172127&travelmode=driving",
+     "w": "https://waze.com/ul?ll=55.55031%2C8.172127&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "מוזיאון Tirpitz",
+     "state": "onsite",
+     "detail": "אפשר בקופה או באתר באותו שבוע.",
+     "link": "https://www.tirpitz.dk/en"
+    }
+   ],
+   "dests": []
+  },
+  {
+   "date": "2027-07-21",
+   "dow": "ד׳",
+   "title": "הוויקינגים של ריבה, ודרומה לגרמניה",
+   "region": "DK→DE",
+   "sleep": "Nordseecamping zum Seehund, Simonsberg",
+   "sleep_link": "https://www.nordseecamping.de/",
+   "notes": [
+    "יוצאים מ-Hvidbjerg ~08:40 (1:17 ש׳ לריבה).",
+    "10:00-13:30 מרכז הוויקינגים (נפתח ב-10:00, 3.5-4 שעות).",
+    "13:30-15:00 צהריים וסיבוב קצר בעיר העתיקה.",
+    "~15:00 יוצאים, 2:17 ש׳ לקמפינג ליד הוזום. מגיעים ~17:30. על הדייק: אגם שחייה וג'ונגל בוץ לילדים."
+   ],
+   "acts": [
+    "ribe"
+   ],
+   "legs": [
+    {
+     "frm": "Hvidbjerg Strand, בלוואנד",
+     "to": "מרכז הוויקינגים בריבה",
+     "km": 70,
+     "mins": 77,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=55.3089%2C8.7679&travelmode=driving&origin=55.546134%2C8.135446",
+     "w": "https://waze.com/ul?ll=55.3089%2C8.7679&navigate=yes"
+    },
+    {
+     "frm": "מרכז הוויקינגים בריבה",
+     "to": "קמפינג Zum Seehund, סימונסברג",
+     "km": 112,
+     "mins": 137,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=54.454689%2C8.973814&travelmode=driving&origin=55.3089%2C8.7679",
+     "w": "https://waze.com/ul?ll=54.454689%2C8.973814&navigate=yes"
+    }
+   ],
+   "km": 182,
+   "drive": 214,
+   "longest": 137,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=54.454689%2C8.973814&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=54.454689%2C8.973814&navigate=yes",
+   "extra": [],
+   "book": [
+    {
+     "what": "מרכז הוויקינגים בריבה",
+     "state": "onsite",
+     "detail": "כרטיסים בקופה.",
+     "link": "https://ribevikingecenter.dk/en/"
+    },
+    {
+     "what": "Nordseecamping zum Seehund",
+     "state": "reserved",
+     "detail": "מגרש Comfort 196. 84 €, דרך ה-Self Service שבמייל. אין מזומן.",
+     "due": "2027-07-07",
+     "when": "לשלם עד 7/7/2027",
+     "link": "https://www.nordseecamping.de/"
+    }
+   ],
+   "dests": [
+    {
+     "id": "ribe",
+     "name_he": "ריבה (Ribe)",
+     "day": "19-20/7",
+     "intro_he": "העיר העתיקה בדנמרק. בבוקר חוות הוויקינגים, אחר כך צהריים ברחובות המרוצפים, ומשם דרומה לגרמניה.",
+     "activities": [
+      {
+       "name_he": "חוות הוויקינגים החיה (VikingeCenter)",
+       "name_local": "Ribe VikingeCenter",
+       "type": "viking",
+       "why_kids_he": "בתי ויקינגים, סוסים, חץ וקשת וגילוף ואפיית לחם. חוויה אמיתית, לא בוויטרינה.",
+       "duration": "3.5-4 שעות",
+       "price": "2 מבוגרים/14+ x 160 + 3 ילדים 3-13 x 85 = 575 + 3 כרטיסי פעילות x 70 = 785 DKK (מחירון אתר רשמי, 2027)",
+       "price_status": "verified",
+       "price_link": "https://www.ribevikingecenter.dk/en/plan-your-visit/opening-hours-and-admission",
+       "season_hours": "26/6-29/8/2027, 10:00-16:30 כל יום",
+       "link": "https://www.ribevikingecenter.dk/en/",
+       "lat": 55.3089,
+       "lon": 8.7679,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ribe_VikingeCenter_-_bild_8.JPG/960px-Ribe_VikingeCenter_-_bild_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Ribe VikingeCenter - bild 8.JPG",
+         "page": "https://commons.wikimedia.org/wiki/File:Ribe_VikingeCenter_-_bild_8.JPG"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ribe_Vikingecenter_-_Storg%C3%A5rden.jpg/960px-Ribe_Vikingecenter_-_Storg%C3%A5rden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Wikimedia Commons: File:Ribe Vikingecenter - Storgården.jpg",
+         "page": "https://commons.wikimedia.org/wiki/File:Ribe_Vikingecenter_-_Storg%C3%A5rden.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=55.3089%2C8.7679&travelmode=driving",
+       "w": "https://waze.com/ul?ll=55.3089%2C8.7679&navigate=yes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-07-22",
+   "dow": "ה׳",
+   "title": "שייט לכלבי הים מבוזום, ולהמבורג",
+   "region": "DE",
+   "sleep": "KNAUS Campingpark Hamburg",
+   "sleep_link": "https://www.knauscamp.de/en/hamburg",
+   "notes": [
+    "1:09 שעות לנמל בוזום. שייט Adler & Eils לשרטון כלבי הים, ~2.5 שעות (ספינת Ol Büsum).",
+    "כרטיסים: באתר מ-סוף ינואר 2027. מחיר 2026: כרטיס משפחה 62.50 € (הורים + 3 ילדים 4-14), 5% הנחה באונליין. אין כניסה עם עגלה.",
+    "משם 1:33 שעות ל-KNAUS. הגעה 14:00-18:00, מכונת צ'ק-אין 18:00-21:00. Wunderbrunnen 2, טל' +49 40 5594225.",
+    "תדלוק לקראת ההחזרה בדרך."
+   ],
+   "acts": [],
+   "legs": [
+    {
+     "frm": "קמפינג Zum Seehund, סימונסברג",
+     "to": "נמל בוזום (שייט כלבי ים)",
+     "km": 54,
+     "mins": 69,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=54.129643%2C8.865803&travelmode=driving&origin=54.454689%2C8.973814",
+     "w": "https://waze.com/ul?ll=54.129643%2C8.865803&navigate=yes"
+    },
+    {
+     "frm": "נמל בוזום (שייט כלבי ים)",
+     "to": "KNAUS Campingpark המבורג",
+     "km": 116,
+     "mins": 93,
+     "over": true,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=53.651291%2C9.929306&travelmode=driving&origin=54.129643%2C8.865803",
+     "w": "https://waze.com/ul?ll=53.651291%2C9.929306&navigate=yes"
+    }
+   ],
+   "km": 170,
+   "drive": 162,
+   "longest": 93,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=53.651291%2C9.929306&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=53.651291%2C9.929306&navigate=yes",
+   "extra": [],
+   "book": [
+    {
+     "what": "שייט לכלבי הים מבוזום (Adler & Eils)",
+     "state": "todo",
+     "detail": "כרטיס משפחה 62.50 € (מחיר 2026), 5% הנחה באונליין. כ-2.5 שעות.",
+     "due": "2027-01-31",
+     "when": "מסוף ינואר 2027, כשנפתח לוח הזמנים",
+     "link": "https://shop.adler-eils.de"
+    },
+    {
+     "what": "KNAUS Campingpark Hamburg",
+     "state": "partial",
+     "detail": "77.70 €, שולמו 38.85 €. היתרה במקום, מזומן או כרטיס.",
+     "when": "משלמים בהגעה",
+     "link": "https://www.knauscamp.de/en/hamburg"
+    }
+   ],
+   "dests": []
+  },
+  {
+   "date": "2027-07-23",
+   "dow": "ו׳",
+   "title": "מחזירים את הקרוואן, אחה״צ בהמבורג",
+   "region": "DE",
+   "sleep": "Radisson Blu Hotel Hamburg Airport",
+   "sleep_link": null,
+   "notes": [
+    "~08:30 יוצאים מ-KNAUS. 19 דק' למלון, עוצרים ומורידים מזוודות (שמירה חינם).",
+    "~09:30 החזרת הקרוואן בתחנה, 30 דק' מהמלון (החלון 08:30-11:30).",
+    "מונית לעיר (~8 דק', 15-20 €) או S-Bahn מ-Rothenburgsort (~14 דק' הליכה). Miniatur Wunderland (להזמין כרטיס עם שעה).",
+    "בערב: S1 ישירות לשדה (~35-40 דק'), המלון 50 מ' מהתחנה. צ'ק-אין 16:00-17:00 אושר."
+   ],
+   "acts": [
+    "ham"
+   ],
+   "legs": [
+    {
+     "frm": "KNAUS Campingpark המבורג",
+     "to": "מלון Radisson Blu בשדה (הורדת מזוודות)",
+     "km": 9,
+     "mins": 19,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=53.6324%2C10.0083&travelmode=driving&origin=53.651291%2C9.929306",
+     "w": "https://waze.com/ul?ll=53.6324%2C10.0083&navigate=yes"
+    },
+    {
+     "frm": "מלון Radisson Blu בשדה (הורדת מזוודות)",
+     "to": "תחנת Indie Campers, המבורג",
+     "km": 15,
+     "mins": 30,
+     "over": false,
+     "optional": false,
+     "g": "https://www.google.com/maps/dir/?api=1&destination=53.53%2C10.07&travelmode=driving&origin=53.6324%2C10.0083",
+     "w": "https://waze.com/ul?ll=53.53%2C10.07&navigate=yes"
+    }
+   ],
+   "km": 24,
+   "drive": 49,
+   "longest": 30,
+   "sleep_g": "https://www.google.com/maps/dir/?api=1&destination=53.6324%2C10.0083&travelmode=driving",
+   "sleep_w": "https://waze.com/ul?ll=53.6324%2C10.0083&navigate=yes",
+   "extra": [
+    {
+     "name": "Miniatur Wunderland",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=53.5437%2C9.9886&travelmode=driving",
+     "w": "https://waze.com/ul?ll=53.5437%2C9.9886&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "Miniatur Wunderland",
+     "state": "todo",
+     "detail": "כרטיס עם שעת כניסה. ביולי נמכר מראש.",
+     "due": "2027-05-01",
+     "when": "כשנפתחת המכירה ליולי (לבדוק באביב 2027)",
+     "link": "https://www.miniatur-wunderland.com/tickets/"
+    },
+    {
+     "what": "Radisson Blu Hamburg Airport",
+     "state": "reserved",
+     "detail": "סוויטה ל-5. 325.40 € בלי ארוחת בוקר, משלמים במלון. ביטול חינם עד 23/7 18:00. שמירת מזוודות חינם.",
+     "when": "משלמים במלון"
+    },
+    {
+     "what": "גיבוי: אכסניית Stintfang",
+     "state": "reserved",
+     "detail": "210 €. צריך חברות DJH. כפילות עם רדיסון.",
+     "due": "2027-07-16",
+     "when": "לבטל או להחליט עד 16/7/2027",
+     "link": "https://www.jugendherberge.de/en/youth-hostels/hamburg-stintfang/"
+    }
+   ],
+   "dests": [
+    {
+     "id": "ham",
+     "name_he": "המבורג (23/7, אחה\"צ)",
+     "day": "23/7",
+     "intro_he": "שיט בנמל, בתעלות ובאלסטר הוא הדרך הכי טובה לראות את העיר עם ילדים. Elbphilharmonie Plaza כבר לא חינם: צריך כרטיס Plaza.",
+     "activities": [
+      {
+       "name_he": "מעבורת HADAG קו 62 (Landungsbrücken-Finkenwerder)",
+       "name_local": "HADAG-Fähre Linie 62",
+       "type": "boat",
+       "why_kids_he": "שיט בנמל על כרטיס רגיל של תחבורה ציבורית: רואים מנופים וספינות ענק.",
+       "duration": "~30 דקות לכיוון",
+       "price": "כרטיס HVV: ילד 6-14 משלם מחיר ילד, עד גיל 5 חינם. 2026 מצוטט: יחיד ~4.10€, יום 8.20€, קבוצה (עד 5) 16.40€. נדרש אימות באתר HVV",
+       "price_status": "estimate",
+       "price_link": "https://www.hvv.de",
+       "season_hours": "מדי יום; לוח זמנים ב-hvv.de",
+       "link": "https://www.hadag.de/",
+       "lat": 53.5455,
+       "lon": 9.9695,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/HADAG_Hafencity.JPG/960px-HADAG_Hafencity.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Hinnerk11 / CC BY-SA 3.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:HADAG_Hafencity.JPG"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/F%C3%A4hre_Neuenfelde_der_HADAG_-_ENI_05113250_-_Hafen_Hamburg-9324.jpg/960px-F%C3%A4hre_Neuenfelde_der_HADAG_-_ENI_05113250_-_Hafen_Hamburg-9324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Raimond Spekking / CC BY-SA 4.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:F%C3%A4hre_Neuenfelde_der_HADAG_-_ENI_05113250_-_Hafen_Hamburg-9324.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=53.5455%2C9.9695&travelmode=driving",
+       "w": "https://waze.com/ul?ll=53.5455%2C9.9695&navigate=yes"
+      },
+      {
+       "name_he": "שיט ב-Barkasse בנמל ובספייכרשטאדט",
+       "name_local": "Barkassenfahrt, Speicherstadt / Hafenrundfahrt",
+       "type": "boat",
+       "why_kids_he": "סירה קטנה בין מחסני לבנים אדומות ותעלות, ולפעמים צריך להוריד את הראש: מרגש.",
+       "duration": "1 שעה (Meyer) עד 2 שעות",
+       "price": "2026: Barkassen-Meyer 1 שעה 24€ מבוגר, 16€ ילד 5-15 (hamburg.de). Maritime Circle Line 23€/11€. חישוב לטווח ל-2 מבוגרים+3 ילדים: ~90€",
+       "price_status": "verified",
+       "price_link": "https://www.hamburg.de/tourismus/hamburg-erkunden/hafenrundfahrt/hafenrundfahrten-hamburg-309396",
+       "season_hours": "מרץ-אוקטובר כל 15-30 דקות מ-Landungsbrücken; מעבר Speicherstadt תלוי גאות",
+       "link": "https://www.barkassen-meyer.de",
+       "lat": 53.54556,
+       "lon": 9.97138,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2010_09_05_Maritime_Circle_Line.JPG/960px-2010_09_05_Maritime_Circle_Line.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Dr. Karl-Heinz Hochhaus / CC BY 3.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:2010_09_05_Maritime_Circle_Line.JPG"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/HH-110315-19896-Kehrwieder-cor.jpg/960px-HH-110315-19896-Kehrwieder-cor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Mbdortmund / GFDL 1.2 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:HH-110315-19896-Kehrwieder-cor.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=53.54556%2C9.97138&travelmode=driving",
+       "w": "https://waze.com/ul?ll=53.54556%2C9.97138&navigate=yes"
+      },
+      {
+       "name_he": "פלאזה של האלבפילהרמוניה (תצפית)",
+       "name_local": "Elbphilharmonie Plaza",
+       "type": "city",
+       "why_kids_he": "תצפית ב-37 מטר על הנמל והעיר: גם גיל 13 מתלהב.",
+       "duration": "45-60 דקות",
+       "price": "לא חינם: דמי הזמנה 5€ לכרטיס, מתחת לגיל 3 חינם. 5 איש = 25€ (קנייה מראש מומלצת)",
+       "price_status": "verified",
+       "price_link": "https://www.elbphilharmonie.de/en/plaza",
+       "season_hours": "10:00-24:00 מדי יום (כניסה אחרונה 23:30)",
+       "link": "https://www.elbphilharmonie.de/en/plaza",
+       "lat": 53.54129,
+       "lon": 9.98421,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Elbphilharmonie_-_Hamburg_03.jpg/960px-Elbphilharmonie_-_Hamburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "H. Zell / CC BY-SA 3.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_-_Hamburg_03.jpg"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hamburg%2C_Hafen%2C_Elbphilharmonie_--_2016_--_3129.jpg/960px-Hamburg%2C_Hafen%2C_Elbphilharmonie_--_2016_--_3129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Dietmar Rabich / CC BY-SA 4.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Hafen,_Elbphilharmonie_--_2016_--_3129.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=53.54129%2C9.98421&travelmode=driving",
+       "w": "https://waze.com/ul?ll=53.54129%2C9.98421&navigate=yes"
+      },
+      {
+       "name_he": "שיט על האלסטר",
+       "name_local": "Alsterrundfahrt (ATG Alster-Touristik)",
+       "type": "boat",
+       "why_kids_he": "שיט רגוע על אגם בלב העיר: פחות מרגש מהנמל, אבל נוח ושקט.",
+       "duration": "~1 שעה",
+       "price": "מ-25€ למבוגר (מחיר \"from\", 3rd-party). מחיר ילד לא נמצא. לבדוק ב-alstertouristik.de",
+       "price_status": "estimate",
+       "price_link": "https://www.hamburg-tourism.de/buchen/tickets/alsterrundfahrten/",
+       "season_hours": "מדי יום מ-Jungfernstieg; לוח 2027 לבדוק",
+       "link": "https://alstertouristik.de",
+       "lat": 53.5527,
+       "lon": 9.9936,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alsterdampfer_Bredenbek_und_Susebek_auf_der_Binnenalster%2C_Hamburg-9077.jpg/960px-Alsterdampfer_Bredenbek_und_Susebek_auf_der_Binnenalster%2C_Hamburg-9077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Raimond Spekking / CC BY-SA 4.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Alsterdampfer_Bredenbek_und_Susebek_auf_der_Binnenalster,_Hamburg-9077.jpg"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alsterdampfer_Eilbek_auf_der_Binnenalster%2C_Hamburg-9091.jpg/960px-Alsterdampfer_Eilbek_auf_der_Binnenalster%2C_Hamburg-9091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Raimond Spekking / CC BY-SA 4.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Alsterdampfer_Eilbek_auf_der_Binnenalster,_Hamburg-9091.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=53.5527%2C9.9936&travelmode=driving",
+       "w": "https://waze.com/ul?ll=53.5527%2C9.9936&navigate=yes"
+      },
+      {
+       "name_he": "מופע המים והאור ב-Planten un Blomen",
+       "name_local": "Wasserlichtkonzerte, Planten un Blomen",
+       "type": "other",
+       "why_kids_he": "מזרקות עם אור ומוזיקה: יפה, אבל ב-22:00, מאוחר לגיל 5 ואחרי יום ארוך.",
+       "duration": "~25 דקות",
+       "price": "חינם (2026)",
+       "price_status": "verified",
+       "price_link": "https://www.hamburg.de/kultur/musik/konzerte/wasserlichtkonzerte-306390",
+       "season_hours": "2026: 1/5-30/9 מדי יום, מאי-אוגוסט 22:00. 2027 לא פורסם. 23/7 הוא יום ההחזרה, אז כנראה לא רלוונטי אם הטיסה בבוקר",
+       "link": "https://www.hamburg.de/kultur/musik/konzerte/wasserlichtkonzerte-306390",
+       "lat": 53.5614,
+       "lon": 9.9783,
+       "images": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wasserlichtkonzert_3.jpg/960px-Wasserlichtkonzert_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Tobias Banaszak / CC BY-SA 2.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Wasserlichtkonzert_3.jpg"
+        },
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Wasserlichtkonzert_4.jpg/960px-Wasserlichtkonzert_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "Tobias Banaszak / CC BY-SA 2.0 (Wikimedia Commons)",
+         "page": "https://commons.wikimedia.org/wiki/File:Wasserlichtkonzert_4.jpg"
+        }
+       ],
+       "g": "https://www.google.com/maps/dir/?api=1&destination=53.5614%2C9.9783&travelmode=driving",
+       "w": "https://waze.com/ul?ll=53.5614%2C9.9783&navigate=yes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-07-24",
+   "dow": "ש׳",
+   "title": "טסים הביתה",
+   "region": "DE",
+   "sleep": null,
+   "notes": [
+    "הולכים ברגל מהמלון לטרמינל (~3 דק'). להגיע לשדה ~09:00. טיסה 11:25."
+   ],
+   "acts": [],
+   "legs": [],
+   "km": 0,
+   "drive": 0,
+   "longest": 0,
+   "sleep_g": null,
+   "sleep_w": null,
+   "extra": [
+    {
+     "name": "נמל התעופה המבורג",
+     "g": "https://www.google.com/maps/dir/?api=1&destination=53.6304%2C9.9882&travelmode=driving",
+     "w": "https://waze.com/ul?ll=53.6304%2C9.9882&navigate=yes"
+    }
+   ],
+   "book": [
+    {
+     "what": "טיסה הביתה 11:25",
+     "state": "reserved",
+     "detail": "הולכים ברגל מהמלון לטרמינל."
+    }
+   ],
+   "dests": []
+  }
+ ]
+}
