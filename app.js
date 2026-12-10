@@ -118,7 +118,7 @@ const dayHref = (date) => `#/day/${date}`;
 // next to it keep their Hebrew order (spec 1.5). Runs on text nodes after each render.
 const HEB = /[\u0590-\u05FF]/;
 const EXPR = String.raw`\d[\d,.]*(?:[x×]\d[\d,.]*)?(?:\s*[+=]\s*\d[\d,.]*(?:[x×]\d[\d,.]*)?)+(?:\s+[A-Z]{2,4}\b)?`;
-const LAT = String.raw`[A-Za-zÀ-ɏ](?:[A-Za-zÀ-ɏ]|&(?=[A-Za-z]))[A-Za-zÀ-ɏ]*(?:[A-Za-zÀ-ɏ0-9'&.\-]|\s(?=[A-Za-zÀ-ɏ0-9]))*`;
+const LAT = String.raw`[A-Za-zÀ-ɏ](?:[A-Za-zÀ-ɏ]|&(?=[A-Za-z]))[A-Za-zÀ-ɏ]*(?:[A-Za-zÀ-ɏ0-9'&]|[.\-](?=[A-Za-zÀ-ɏ0-9])|\s(?=[A-Za-zÀ-ɏ0-9]))*`;
 const LATIN_RUN = new RegExp(`${EXPR}|${LAT}`, 'g');
 function isolateLatin(root) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
