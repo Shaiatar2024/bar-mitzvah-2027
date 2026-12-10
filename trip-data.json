@@ -874,10 +874,18 @@
     {
      "what": "גיבוי: אכסניית Stintfang",
      "state": "reserved",
-     "detail": "210 €. צריך חברות DJH. כפילות עם רדיסון.",
+     "detail": "210 €. צריך חברות DJH. כפילות עם רדיסון ו-a&o.",
      "due": "2027-07-16",
      "when": "לבטל או להחליט עד 16/7/2027",
      "link": "https://www.jugendherberge.de/en/youth-hostels/hamburg-stintfang/"
+    },
+    {
+     "what": "גיבוי: a&o Hamburg City",
+     "state": "reserved",
+     "detail": "חדר לשישה. 279.28 €, משלמים במקום (רק כרטיס, אין מזומן). ביטול חינם עד 21/7/2027 23:59. כפילות עם רדיסון ו-Stintfang.",
+     "due": "2027-07-21",
+     "when": "לבטל או להחליט עד 21/7/2027",
+     "link": "https://www.aohostels.com/en/hamburg/hamburg-city/"
     }
    ],
    "dests": [
