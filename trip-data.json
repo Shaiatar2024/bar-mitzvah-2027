@@ -699,10 +699,10 @@
     },
     {
      "what": "Nordseecamping zum Seehund",
-     "state": "reserved",
-     "detail": "מגרש Comfort 196. 84 €, דרך ה-Self Service שבמייל. אין מזומן.",
+     "state": "partial",
+     "detail": "מגרש Comfort 196. 84 €, שולמה מקדמה של 50 € (11/12/2026). היתרה 34 € דרך ה-Self Service שבמייל. אין מזומן.",
      "due": "2027-07-07",
-     "when": "לשלם עד 7/7/2027",
+     "when": "יתרה 34 € עד 7/7/2027",
      "link": "https://www.nordseecamping.de/"
     }
    ],
